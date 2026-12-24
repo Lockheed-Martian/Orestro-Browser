@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>Orestro Browser for macOS · Apple silicon</title>
+    <link>https://lockheed-martian.github.io/Orestro-Browser/</link>
+    <description>Stable macOS releases for Apple silicon.</description>
+    <language>en</language>
+  </channel>
+</rss>
